@@ -1,0 +1,7 @@
+# Python dependencies
+
+# Engine Local (GPU)
+faster-whisper
+
+# Engine Groq (API)
+groq
